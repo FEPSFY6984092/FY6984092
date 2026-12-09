@@ -96,6 +96,14 @@ This article will discuss the use of AM, the benefits of it compared to traditio
       </pre>
     </p>
 
+    <h3 id="Case_Study1">Design Freedom</h3>
+
+    <p class="ex1">
+      <pre id="Case_Study1_InText">
+        ##Case Study 1##
+      </pre>
+    </p>
+
   <h3 id="References">References</h3>
 
     <p class="ex1">
@@ -183,8 +191,9 @@ This article will discuss the use of AM, the benefits of it compared to traditio
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("Introduction_InText");
     const DesignFreedomCount = displayWordCount("Design_Freedom_InText");
+    const CaseStudy1Count = displayWordCount("Case_Study1_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + DesignFreedomCount;
+    const totalWordCount = IntroductionCount + DesignFreedomCount + CaseStudy1Count;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
