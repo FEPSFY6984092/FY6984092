@@ -127,6 +127,22 @@ This weight saving reduces the unsprung mass, allowing the springs and dampers t
       </pre>
     </p>
 
+<h3 id="Limitations">Limitations</h3>
+
+    <p class="ex1">
+      <pre id="Limitations_InText">
+However, AM has drawbacks. In Walton and Moztarzadeh’s case study, the printed upright cost around seven times more than machining (Walton and Moztarzadeh, 2017, p. 210). AM is not a direct replacement for machining in mass production due to manufacturing time being longer (Walton and Moztarzadeh, 2017, p. 206). The layer-based manufacturing of AM parts leads to increased surface roughness, concentrating stress; repeated loads result in early failures, while porosity makes their strength less predictable (Herzog et al., 2016, p. 388). This is why AM is mostly used where performance is the utmost priority, with higher budgets: for example, motorsport, aerospace or tooling solutions (Walton and Moztarzadeh, 2017, p. 210).
+      </pre>
+    </p>
+
+<h3 id="Conclusion">Conclusion</h3>
+
+    <p class="ex1">
+      <pre id="Conclusion_InText">
+However, AM has drawbacks. In Walton and Moztarzadeh’s case study, the printed upright cost around seven times more than machining (Walton and Moztarzadeh, 2017, p. 210). AM is not a direct replacement for machining in mass production due to manufacturing time being longer (Walton and Moztarzadeh, 2017, p. 206). The layer-based manufacturing of AM parts leads to increased surface roughness, concentrating stress; repeated loads result in early failures, while porosity makes their strength less predictable (Herzog et al., 2016, p. 388). This is why AM is mostly used where performance is the utmost priority, with higher budgets: for example, motorsport, aerospace or tooling solutions (Walton and Moztarzadeh, 2017, p. 210).
+      </pre>
+    </p>
+
   <h3 id="References">References</h3>
 
     <p class="ex1">
@@ -216,8 +232,10 @@ This weight saving reduces the unsprung mass, allowing the springs and dampers t
     const DesignFreedomCount = displayWordCount("Design_Freedom_InText");
     const CaseStudy1Count = displayWordCount("Case_Study1_InText");
     const CaseStudy2Count = displayWordCount("Case_Study2_InText");
+    const LimitationsCount = displayWordCount("Limitations_InText");
+    const ConclusionCount = displayWordCount("COnclusion_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + DesignFreedomCount + CaseStudy1Count + CaseStudy2Count;
+    const totalWordCount = IntroductionCount + DesignFreedomCount + CaseStudy1Count + CaseStudy2Count + LimitationsCount + ConclusionCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
