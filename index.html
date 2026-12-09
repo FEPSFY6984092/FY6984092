@@ -114,6 +114,19 @@ Figure 2: Aerospike hot-fire test (LEAP 71, 2024b)
       </pre>
     </p>
 
+<h3 id="Case_Study2">Case study 2: The Bugatti Tourbillon</h3>
+
+    <p class="ex1">
+      <pre id="Case_Study2_InText">
+Bugatti’s previous hypercar, the Chiron, used steel double wishbone suspension. Its successor, the Tourbillon, uses a new 3D-printed aluminium, organically designed suspension arm (Figure 3), similar to the topology-optimised shapes described in the Design Freedom section. As a result, the engineers have saved 45% in suspension weight compared to the Chiron (Bugatti, 2024).
+
+Figure 3: The Tourbillon’s 3D-printed aluminium suspension (Bugatti, 2025)
+
+This matches academic research, where a topology-optimised, 3D-printed Formula Student suspension upright was 36% lighter than its original machined aluminium design (Walton and Moztarzadeh, 2017, p. 209).
+This weight saving reduces the unsprung mass, allowing the springs and dampers to better control the wheel’s movement over bumps without unsettling the rest of the car (sprung mass) (Seward, 2014, p. 154).
+      </pre>
+    </p>
+
   <h3 id="References">References</h3>
 
     <p class="ex1">
@@ -202,8 +215,9 @@ Figure 2: Aerospike hot-fire test (LEAP 71, 2024b)
     const IntroductionCount = displayWordCount("Introduction_InText");
     const DesignFreedomCount = displayWordCount("Design_Freedom_InText");
     const CaseStudy1Count = displayWordCount("Case_Study1_InText");
+    const CaseStudy2Count = displayWordCount("Case_Study2_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + DesignFreedomCount + CaseStudy1Count;
+    const totalWordCount = IntroductionCount + DesignFreedomCount + CaseStudy1Count + CaseStudy2Count;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
