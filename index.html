@@ -90,7 +90,7 @@
 </table>
 
 <hr>
-  
+
   <h3 id="Abstract">Abstract</h3>
 
     <p class="ex1">
@@ -99,31 +99,39 @@ Additive manufacturing (AM) builds parts layer by layer, unlike machining or cas
       </pre>
     </p>
 
+
+<div id="Introduction_InText">
   <h3 id="Introduction">Introduction</h3>
 
     <p class="ex1">
-      <pre id="Introduction_InText">
+      <pre>
 Additive manufacturing (AM), commonly known as 3D printing, is the process of making a physical part from a three-dimensional CAD model, which is sliced into thin layers and built up one layer at a time (Zhang and Liou, 2021). AM was first introduced in the 1980s by Hideo Kodama (1981, cited in Zhang and Liou, 2021), demonstrating a printed solid model. Unlike machining, which removes material from a larger block, or casting, which pours molten material into an inverse mould, AM builds the part up using the material (Zhang and Liou, 2021). A machining tool has to reach every surface it cuts, so most hollow or internal features are near to impossible to create, while casting needs a mould made first, adding to the difficulty (Zhang and Liou, 2021).
 Metal AM often uses fusible powders (powders that melt and fuse together), an idea first introduced by Ciraud (1972, cited in Zhang and Liou, 2021), a method that modern powder-based 3D sintering machines still build on. The process involves spreading powder in a thin layer; a concentrated laser melts each layer, fusing the powders into the sliced layer; then the platform lowers for another thin layer of fusible powder to be spread on top; these steps, repeated, result in a solid object (Herzog et al., 2016, p. 372).
 This article will discuss the use of AM, the benefits of it compared to traditional methods, how it has enabled design to change, and modern practical use cases.
 
       </pre>
     </p>
+</div>
 
+
+<div id="Design_Freedom_InText">
   <h3 id="Design_Freedom">Design Freedom</h3>
 
     <p class="ex1">
-      <pre id="Design_Freedom_InText">
+      <pre>
 AM’s biggest advantages are design freedom and short lead times (Herzog et al., 2016, p. 371). Whether a shape is complex or simple, it is no harder to print, and most hollow or internal features are possible (Zhang and Liou, 2021). No tooling is required; the sliced CAD file is simply sent to the printer (Zhang and Liou, 2021).
 One way designers take advantage of AM is topology optimisation (TO). TO is an algorithm-based optimisation tool which works to determine the optimal material layout to achieve the best structural stiffness with a set of given constraints (Plocher and Panesar, 2019, p. 3). Given where the part is fixed, where forces are applied, and how much material is allowed, the software runs finite element analysis (FEA), a computer-simulated stress test, repeatedly adjusting the material until the design is optimised (Plocher and Panesar, 2019, p. 3). 
 However, the resulting geometries are often organic, which creates complexities when trying to manufacture them by traditional processes (Walton and Moztarzadeh, 2017, p. 205). The part then needs to be simplified before machining, which undoes some of the performance gained from the optimisation (Walton and Moztarzadeh, 2017, p. 207). This is where AM removes the need to simplify the design, making the most of the optimisation process (Walton and Moztarzadeh, 2017, p. 205; Plocher and Panesar, 2019, p. 2).
       </pre>
     </p>
+</div>
 
-    <h3 id="Case_Study1">Case study 1: The Aerospike Engine</h3>
+
+<div id="Case_Study1_InText">
+  <h3 id="Case_Study1">Case study 1: The Aerospike Engine</h3>
 
     <p class="ex1">
-      <pre id="Case_Study1_InText">
+      <pre>
 Unlike a traditional bell-nozzle rocket engine, the aerospike engine uses a ring-shaped combustion chamber encircling a central spike, keeping it efficient at all altitudes, whereas a bell-nozzle engine has a peak-performing altitude (LEAP 71, 2024a).
 The design was recognised in the 1950s and tested through the 1980s and 1990s by NASA. However, its complexity was too demanding for the manufacturing and materials technology of the time (Metal AM, 2022).
 Typical cooling channels are milled in the engine wall as rectangular channels. The aerospike’s geometry does not allow for that simple approach. An aerospike needs complex curved cooling channels running through the structure, which machining could not produce (Metal AM, 2022).
@@ -135,11 +143,14 @@ In November 2024, LEAP 71 and Aconity3D unveiled their aerospike rocket engine f
 Figure 2: Aerospike hot-fire test (LEAP 71, 2024b)
       </pre>
     </p>
+</div>
 
-<h3 id="Case_Study2">Case study 2: The Bugatti Tourbillon</h3>
+
+<div id="Case_Study2_InText">
+  <h3 id="Case_Study2">Case study 2: The Bugatti Tourbillon</h3>
 
     <p class="ex1">
-      <pre id="Case_Study2_InText">
+      <pre>
 Bugatti’s previous hypercar, the Chiron, used steel double wishbone suspension. Its successor, the Tourbillon, uses a new 3D-printed aluminium, organically designed suspension arm (Figure 3), similar to the topology-optimised shapes described in the Design Freedom section. As a result, the engineers have saved 45% in suspension weight compared to the Chiron (Bugatti, 2024).
 
 Figure 3: The Tourbillon’s 3D-printed aluminium suspension (Bugatti, 2025)
@@ -148,25 +159,33 @@ This matches academic research, where a topology-optimised, 3D-printed Formula S
 This weight saving reduces the unsprung mass, allowing the springs and dampers to better control the wheel’s movement over bumps without unsettling the rest of the car (sprung mass) (Seward, 2014, p. 154).
       </pre>
     </p>
+</div>
 
-<h3 id="Limitations">Limitations</h3>
+
+<div id="Limitations_InText">
+  <h3 id="Limitations">Limitations</h3>
 
     <p class="ex1">
-      <pre id="Limitations_InText">
+      <pre>
 However, AM has drawbacks. In Walton and Moztarzadeh’s case study, the printed upright cost around seven times more than machining (Walton and Moztarzadeh, 2017, p. 210). AM is not a direct replacement for machining in mass production due to manufacturing time being longer (Walton and Moztarzadeh, 2017, p. 206). The layer-based manufacturing of AM parts leads to increased surface roughness, concentrating stress; repeated loads result in early failures, while porosity makes their strength less predictable (Herzog et al., 2016, p. 388). This is why AM is mostly used where performance is the utmost priority, with higher budgets: for example, motorsport, aerospace or tooling solutions (Walton and Moztarzadeh, 2017, p. 210).
       </pre>
     </p>
+</div>
 
-<h3 id="Conclusion">Conclusion</h3>
+
+<div id="Conclusion_InText">
+  <h3 id="Conclusion">Conclusion</h3>
 
     <p class="ex1">
-      <pre id="Conclusion_InText">
+      <pre>
 This article has explored how additive manufacturing extends the limit of design complexity.
 The aerospike engine showed that AM can make designs which were once deemed virtually impossible, while the Bugatti Tourbillon showed it can save 45% of the suspension’s weight.
 However, AM’s cost, slower production and layered structure mean it is currently best suited to motorsport, aerospace, and tooling solutions.
 For mechanical engineers, this means design is becoming limited less by how a part is made, and more by what it needs to do.
       </pre>
     </p>
+</div>
+
 
   <h3 id="References">References</h3>
 
